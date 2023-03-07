@@ -107,3 +107,6 @@ Affects:
 If checked, generated email addresses will use the domains of actual email providers instead of generating randomized domains. Unchecked by default.
 
 > **Warning:** If enabled, there's a pretty good chance that Randomize Everything may generate real, existing email addresses, especially for popular providers like Gmail. Exercise caution, or just turn this setting off, if this could be a problem. 
+
+Affects:
+- Random email address 
