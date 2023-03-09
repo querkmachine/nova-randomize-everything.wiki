@@ -436,7 +436,7 @@ The list of domain extensions (or TLDs) used when generating can be configured u
 
 Example outputs: 
 
-- `http://www.sint.org/lorem/ea?dolore=nostrud&cillum=1756#minim`
+- `https://dolorexcepteur.net/esse/lorem?non=nulla&ea=6135#nostrud`
 - `https://amet.loremdodeserunt.org/nostrud/deserunt?reprehenderit=duis&aute=4784#amet`
 - `http://veniam.veniamenimadipisicing.com/ea/mollit?ea=sit&nisi=6290#et`
 - `http://www.nostrudofficia.com/dolore/labore?nostrud=est&non=5866#reprehenderit`
