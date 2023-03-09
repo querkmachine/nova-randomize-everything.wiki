@@ -333,7 +333,7 @@ Example outputs with CSS compatible formats enabled:
 
 ## Countries
 
-> **Note** Despite the names of these generators, this list of possible outputs contains all options that are part of ISO 3166-1, which includes both independent countries and non-independent territories. For example, Puerto Rico is listed separately from the United States. 
+> **Note:** Despite the names of these generators, the list of possible outputs contains all options that are part of ISO 3166-1, which includes both independent countries and non-independent territories. For example, Puerto Rico is listed separately from the United States. 
 
 ### Random country name
 Selects a random country name from an internal list of countries.
