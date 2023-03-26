@@ -2,3 +2,4 @@ Welcome to the Randomize Everything wiki. This section includes some more in-dep
 
 - [Examples of output from each generator](https://github.com/querkmachine/nova-randomize-everything/wiki/Generator-ouput-examples)
 - [Overview of settings options](https://github.com/querkmachine/nova-randomize-everything/wiki/Settings)
+- [Usage tips and tricks](https://github.com/querkmachine/nova-randomize-everything/wiki/Usage-tips-and-tricks)
