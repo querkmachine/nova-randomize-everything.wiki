@@ -78,8 +78,8 @@ Example outputs:
 
 ## Numbers
 
-### Random integer
-Generates an integer (a whole number) between a defined minimum and maximum.
+### Random whole number
+Generates an integer between a defined minimum and maximum.
 
 By default, you are asked for a minimum and maximum each time. You can turn this off with the ['Insert numbers without prompting' setting](https://github.com/querkmachine/nova-randomize-everything/wiki/Settings#insert-numbers-without-prompting). The default minimum and maximum can be set using the ['Default number range' setting](https://github.com/querkmachine/nova-randomize-everything/wiki/Settings#default-number-range).
 
@@ -91,8 +91,8 @@ Example outputs:
 - `46`
 - `67`
 
-### Random float
-Generates a float (a decimal number) between a defined minimum and maximum.
+### Random decimal number
+Generates a float between a defined minimum and maximum.
 
 By default, you are asked for a minimum and maximum each time. You can turn this off with the ['Insert numbers without prompting' setting](https://github.com/querkmachine/nova-randomize-everything/wiki/Settings#insert-numbers-without-prompting). The default minimum and maximum can be set using the ['Default number range' setting](https://github.com/querkmachine/nova-randomize-everything/wiki/Settings#default-number-range). The number of decimal places generated can be configured using the ['Decimal places' setting](https://github.com/querkmachine/nova-randomize-everything/wiki/Settings#decimal-places).
 
@@ -104,8 +104,8 @@ Example outputs:
 - `99.29854`
 - `27.42158`
 
-### Random binary integer
-Generates an integer (a whole number) between a defined minimum and maximum... but in binary!
+### Random binary number
+Generates an binary integer between a defined minimum and maximum... but in binary!
 
 > **Note:** Binary integer generation only supports positive numbers.
 
@@ -121,7 +121,7 @@ Example outputs:
 
 ## Machine addresses
 
-### Random IP address (v4)
+### Random IPv4 address
 Generates a random IPv4 address.
 
 Example outputs:
@@ -132,7 +132,7 @@ Example outputs:
 - `41.69.254.41`
 - `99.9.140.227`
 
-### Random IP address (v6)
+### Random IPv6 address
 Generates a random IPv6 address. 
 
 > **Note:** This generator only produces fully-qualified IPv6 addresses. It doesn't generate shorthand addresses like `59b0::1ad4:44:8d5:f2bd` or accommodate special uses included into the spec, like `::1`.
@@ -219,31 +219,73 @@ Example outputs:
 
 ## Dates and times
 
-### Random date (ISO-8601)
-Generates a date in the `YYYY-MM-DD` format.
+### Random date
+By default, generates a date in the `YYYY-MM-DD` (ISO 8601) format. This can be changed in extension settings to use the DD/MM/YYYY format or U.S. MM/DD/YYYY format.
 
 The minimum and maximum years can be set using the ['Earliest possible year'](https://github.com/querkmachine/nova-randomize-everything/wiki/Settings#earliest-possible-year) and ['Latest possible year' settings](https://github.com/querkmachine/nova-randomize-everything/wiki/Settings#latest-possible-year).
 
-Example outputs:
+Example outputs of YYYY-MM-DD format:
 
-- `2044-09-21`
-- `2096-06-11`
-- `1960-07-25`
-- `1977-10-04`
-- `2002-05-26`
+- `2035-01-22`
+- `2054-01-15`
+- `1960-06-13`
+- `2099-05-24`
+- `2001-02-07`
 
-### Random time (ISO-8601)
-Generates a time in the `HH:MM:SS` format, using the 24-hour clock.
+Example outputs of DD/MM/YYYY format:
 
-Example outputs:
+- `30/06/1965`
+- `06/01/2033`
+- `05/04/2044`
+- `25/06/2036`
+- `04/09/1922`
 
-- `11:06:22`
-- `06:49:19`
-- `20:35:09`
-- `13:34:48`
-- `10:36:12`
+Example outputs of MM/DD/YYYY format:
 
-### Random date and time (ISO-8601)
+- `12/04/2038`
+- `11/06/2018`
+- `06/30/1911`
+- `11/20/1970`
+- `01/23/1935`
+
+### Random time
+By default, generates a time in the `HH:MM:SS` (ISO 8601) format, using the 24-hour clock. This can be changed to the 12-hour clock in extension settings.
+
+The presence of seconds can additionally be disabled in extension settings.
+
+Example outputs of 24-hour clock with seconds:
+
+- `18:15:24`
+- `11:02:09`
+- `00:32:14`
+- `17:01:17`
+- `15:36:18`
+
+Example outputs of 24-hour clock without seconds:
+
+- `13:13`
+- `10:42`
+- `15:44`
+- `14:55`
+- `10:48`
+
+Example outputs of 12-hour clock with seconds:
+
+- `9:03:23 p.m.`
+- `5:13:10 a.m.`
+- `12:47:11 a.m.`
+- `10:12:26 p.m.`
+- `2:30:57 a.m.`
+
+Example outputs of 12-hour clock without seconds:
+
+- `6:16 p.m.`
+- `8:55 a.m.`
+- `10:11 a.m.`
+- `11:47 p.m.`
+- `8:08 p.m.`
+
+### Random date and time (ISO 8601)
 Generates a date and time in the ISO 8601 standard format.
 
 The minimum and maximum years can be set using the ['Earliest possible year'](https://github.com/querkmachine/nova-randomize-everything/wiki/Settings#earliest-possible-year) and ['Latest possible year' settings](https://github.com/querkmachine/nova-randomize-everything/wiki/Settings#latest-possible-year).
@@ -276,7 +318,7 @@ Example outputs with no timezone indicators:
 
 ## Colors
 
-### Random hex color
+### Random hexadecimal color
 Generates a random hexadecimal color code.
 
 Whether the color code is formatted in uppercase or lowercase can be set using the ['Capitalize generated hex colors' setting](https://github.com/querkmachine/nova-randomize-everything/wiki/Settings#capitalize-generated-hex-colors).
@@ -346,7 +388,7 @@ Example outputs:
 - `Malta`
 - `Mongolia`
 
-### Random country code (ISO-3166 alpha-2)
+### Random country code (ISO 3166 alpha-2)
 Selects a random ISO 3166 alpha-2 country code from an internal list of countries.
 
 Example outputs: 
@@ -357,7 +399,7 @@ Example outputs:
 - `HM`
 - `TH`
 
-### Random country code (ISO-3166 alpha-3)
+### Random country code (ISO 3166 alpha-3)
 Selects a random ISO 3166 alpha-3 country code from an internal list of countries.
 
 Example outputs: 
@@ -368,7 +410,7 @@ Example outputs:
 - `COK`
 - `COG`
 
-### Random country code (ISO-3166 numeric)
+### Random country code (ISO 3166 numeric)
 Selects a random ISO 3166 numeric country code from an internal list of countries.
 
 Example outputs: 
