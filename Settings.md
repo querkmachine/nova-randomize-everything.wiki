@@ -14,9 +14,9 @@ The settings are split into sections according to which generators they affect.
 Changes the length of generated strings. Can be between `1` and `9999`. Default is `32`.
 
 Affects: 
-- Random string (Alphabetical)
-- Random string (Alphanumeric)
-- Random string (Password-like)
+- Random string (alphabetical)
+- Random string (alphanumeric)
+- Random string (password-like)
 
 ## Numbers
 
@@ -24,9 +24,9 @@ Affects:
 If checked, will skip the prompt asking for a number range and will use the 'Default number range' setting instead. Unchecked by default.
 
 Affects: 
-- Random integer
-- Random float
-- Random binary integer
+- Random whole number
+- Random decimal number
+- Random binary number
 
 ### Default number range
 The default minimum and maximum numbers to use for random number generation, as a comma-separated set of digits. Both numbers are inclusive. Defaults to `0,100` (a minimum of 0 and maximum of 100).
@@ -34,9 +34,9 @@ The default minimum and maximum numbers to use for random number generation, as 
 If 'Insert numbers without prompting' is checked, this setting will use the configured range immediately. Otherwise, the prompt will be prefilled with this setting.
 
 Affects: 
-- Random integer
-- Random float
-- Random binary integer 
+- Random whole number
+- Random decimal number
+- Random binary number
 
 > **Note:** Binary integers generation currently only supports positive numbers. Any numbers less than 0 will be rounded up to 0 when generating binary integers.
 
@@ -44,23 +44,41 @@ Affects:
 How many decimal places floats should generate with. Allows values between `1` and `15`. Defaults to `5`.
 
 Affects:
-- Random float
+- Random decimal number
 
 ## Dates and times
+
+### Date format
+Allows you to choose the format of generated dates. Options are `YYYY-MM-DD` (ISO 8601 format), `DD/MM/YYYY` and `MM/DD/YYYY`. Defaults to `YYYY-MM-DD`.
+
+Affects:
+- Random date
+
+### Time format
+Allows you to choose the format of generated times. Options are the 24-hour clock and the 12-hour clock. Defaults to the 24-hour clock.
+
+Affects:
+- Random time
+
+### Include seconds
+Whether generated times include seconds. If not enabled, times will only contain hours and minutes. Defaults to being enabled.
+
+Affects:
+- Random time
 
 ### Earliest possible year
 The earliest year that can be used in a generated date. Allows values between `0` and `9999`. Defaults to `1900`.
 
 Affects:
-- Random date (ISO-8601)
-- Random date and time (ISO-8601) 
+- Random date
+- Random date and time (ISO 8601) 
 
 ### Latest possible year
 The latest year that can be used in a generated date. Allows values between `0` and `9999`. Defaults to `2100`.
 
 Affects:
-- Random date (ISO-8601)
-- Random date and time (ISO-8601) 
+- Random date
+- Random date and time (ISO 8601) 
 
 ### Timezone format
 Whether to include timezone indicators in generated timestamps. Has three options:
@@ -76,7 +94,7 @@ Whether to include timezone indicators in generated timestamps. Has three option
   - Generates dates like `2023-03-07T22:09:47`.
 
 Affects:
-- Random date and time (ISO-8601) 
+- Random date and time (ISO 8601) 
 
 ## Colors
 
@@ -84,7 +102,7 @@ Affects:
 If checked, generated hexadecimal colors will be presented in uppercase, as is the preferred standard by some web developers (`#BADA55` instead of `#bada55`). Checked by default.
 
 Affects:
-- Random hex color
+- Random hexadecimal color
 
 ### Output colors in CSS compatible formats
 If checked, generated RGB and HSL colors will be formatted for use in CSS. Checked by default.
